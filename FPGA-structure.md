@@ -1,5 +1,4 @@
 FPGA structure
-* [[LUT]]
 * [[Logic Cell]]
 * [[Logic Block]]
 * [[Routing fabric]]
