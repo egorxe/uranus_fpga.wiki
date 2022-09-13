@@ -2,3 +2,9 @@ Uranus FPGA logic cell contains fracturable LUT4 and one D-flip flop. First logi
 
 ![LUT](https://user-images.githubusercontent.com/30298202/189915477-066d64e8-83ed-4523-a784-a8767d48b249.png)
 Uranud FPGA logic cell structure
+
+Logic cell config register maping:
+
+|17|16|15:8|7:0|
+|--|--|----|---|
+|frac(1-enabled)|MX2(0-async)|LUT low|LUT high|
