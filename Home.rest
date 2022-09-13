@@ -27,7 +27,7 @@ Logic Cell
 
 Uranus FPGA logic 6-input cell contains fracturable LUT4 and one D-flip flop. First logic cell output (output0) can be synchronous or asynchronous (selecting by MX2). Scecond output is used for LUT3 low asynchronous output in fracturable LUT operation mode of logic cell. It is worth noting, that in fracturable mode each LUT3 has independent inputs.
 
-.. image:: https://user-images.githubusercontent.com/30298202/189946292-62588ac3-550f-47e7-b80b-a3922c8b5858.png
+.. image:: img/LUT.png
 
 Uranus FPGA logic cell structure
 
@@ -49,10 +49,9 @@ Each crossbar MUX can connect every logic cells output or some of inputs with on
 
 Config block is a simple shift register, that receives config data from input interface and pop it to the next logic block. Configuration is completed when all config shift register chain if filled.
 
-.. image:: https://user-images.githubusercontent.com/30298202/189947854-47a2fbd2-fabd-44fa-bf5d-accf98579e6a.png
+.. image:: Logic_block.png
 
 Structure of Uranus FPGA logic block
-
 
 
 --------------------
