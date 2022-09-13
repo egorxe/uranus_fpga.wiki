@@ -21,6 +21,8 @@ Quick start guide
 FPGA structure
 ===================
 
+
+
 --------------------
 Logic Cell
 --------------------
@@ -49,14 +51,24 @@ Each crossbar MUX can connect every logic cells output or some of inputs with on
 
 Config block is a simple shift register, that receives config data from input interface and pop it to the next logic block. Configuration is completed when all config shift register chain if filled.
 
-.. image:: Logic_block.png
+.. image:: img/Logic_block.png
 
 Structure of Uranus FPGA logic block
-
-
+ 
 --------------------
 Routing Node
 --------------------
+
+Routing node consists of several routing MUXes, that connects routing tracks and logic block outputs to next routing tracks.
+
+.. image:: img/routing_node.png
+
+Uranus FPGA routing node
+
+.. image:: img/routing_node_mux.png
+
+Uranus FPGA routing MUX
+
 
 --------------------
 Clock nets
